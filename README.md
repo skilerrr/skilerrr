@@ -25,12 +25,8 @@
 
 ---
 
-## 📈 Git Stats
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=skilerrr&show_icons=true&theme=transparent&hide_border=true&title_color=61afef&icon_color=98c379&text_color=abb2bf" height="150" alt="stats card" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=skilerrr&layout=compact&theme=transparent&hide_border=true&title_color=61afef&text_color=abb2bf" height="150" alt="languages card" />
-</p>
-
+Left this Github Account to archive and host my works!
+Primarily loves editing and designing, I'll comeback whenever I would like to!
 ---
 
 ## 🌌 Connect with me
