@@ -28,10 +28,3 @@
 Left this Github Account to archive and host my works!
 Primarily loves editing and designing, I'll comeback whenever I would like to!
 ---
-
-## 🌌 Connect with me
-<p align="left">
-  <a href="https://instagram.com/skylerproject_" target="_blank">
-    <img src="https://id.wikipedia.org/wiki/Instagram" alt="Instagram" />
-  </a>
-</p>
