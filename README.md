@@ -21,7 +21,7 @@
 ### ⚙️ Back-End & Database
 | Server & Logic | Cloud & Database |
 | :--- | :--- |
-| PHP (Laravel) | Firebase, Vercel |
+| PHP (Laravel) | Supabase, Vercel, Google Cloud |
 
 ---
 
